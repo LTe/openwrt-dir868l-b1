@@ -100,7 +100,7 @@ when coming from a different OpenWrt build.
 | path | what |
 |---|---|
 | `openwrt/` | upstream OpenWrt, git submodule pinned to a commit |
-| `patches/` | applied on top of it: DIR-868L B1 device support (PR openwrt/openwrt#20684), a netifd fix, iwinfo `wl` backend, Ethernet RX headroom |
+| `patches/` | applied on top of it: DIR-868L B1 device support (PR openwrt/openwrt#20684), iwinfo `wl` backend, Ethernet RX headroom |
 | `feed/` | an OpenWrt package feed: `kmod-brcm-wl-blob` (driver), `brcm-wl-tools` (nas, eapd, wlconf, wl, libnvram), `wlblob-utils` (netifd integration) |
 | `config.seed` | the `.config` delta: target, device, these packages, LuCI |
 | `Makefile` | glue: submodule, patches, feed, config, build, copy images to `out/` |
